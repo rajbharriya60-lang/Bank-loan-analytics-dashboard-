@@ -1,4 +1,6 @@
 # 🏦 Bank Loan Analytics Dashboard | Excel Project
+![Dashboard Top](Screenshot%202026-12-14%20151525.png)
+![Dashboard Bottom](Screenshot%202026-12-14%20152239.png)
 
 Hi! I'm Riya Rajbhar, a Business Analyst fresher.
 This is my end-to-end Excel project where I turned raw bank loan data into a clean, interactive dashboard.
