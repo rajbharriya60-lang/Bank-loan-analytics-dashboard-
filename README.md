@@ -16,3 +16,4 @@ Analyzed 39,717 loan records to track a 445.6M loan portfolio using Excel.
 ## Project by
 Riya Rajbhar
 Business Analyst | SQL | Power BI | Excel
+📊 Dashboard Excel File: [Click here to view Dashboard](https://1drv.ms/x/c/39d15efbed072d68/IQBoqI1RH8CtQbEOGkI17HvwAfI01IU4mHjpz-PL09sQGHs7e-WR%uX)
