@@ -26,3 +26,4 @@ MS Excel | Pivot Tables | Pivot Charts | Slicers | Dashboard Design | Data Clean
 I am a Business Analyst fresher looking for a full-time fresher role where I can use Excel, SQL & Power BI to solve real business problems and help teams make data-driven decisions.
 
 Let's connect! ✨
+https://www.linkedin.com/in/riya-rajbhar-233742355 
